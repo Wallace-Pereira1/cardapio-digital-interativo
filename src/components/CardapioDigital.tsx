@@ -72,7 +72,7 @@ const CardapioDigital: React.FC = () => {
       mensagem += `• ${item.nome} (x${item.quantidade}) - R$ ${(item.preco * item.quantidade).toFixed(2)}\n`;
     });
     mensagem += `\n*Valor Total: R$ ${valorTotal.toFixed(2)}*`;
-    window.open(`https://wa.me/5521999999999?text=${encodeURIComponent(mensagem)}`, '_blank');
+    window.open(`https://wa.me/5521999688381?text=${encodeURIComponent(mensagem)}`, '_blank');
   };
 
   return (
