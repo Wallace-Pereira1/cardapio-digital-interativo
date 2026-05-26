@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ShoppingBag, Menu, X, Search } from 'lucide-react';
+import logo from '../assets/logo.png';
 
 interface NavbarProps {
   categorias: string[];
@@ -38,7 +39,8 @@ const Navbar: React.FC<NavbarProps> = ({
               {menuAberto ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
             
-            <h1 className="text-xl sm:text-2xl font-black tracking-tight text-zinc-900 dark:text-zinc-50 whitespace-nowrap">
+            <h1 className="text-xl sm:text-2xl font-black tracking-tight text-zinc-900 dark:text-zinc-50 flex items-center gap-2">
+              <img src={logo} alt="Logo" className="w-8 h-8 object-contain" />
               Bistrô & Co. <span className="text-amber-500 font-normal text-sm ml-0.5 hidden sm:inline">Gastronomia</span>
             </h1>
           </div>
